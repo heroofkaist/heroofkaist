@@ -16,9 +16,9 @@ I build web applications, serverless services and AI developer tools, with a foc
 
 ## Open-source contributions
 
-| Project | Description | Contribution |
-| :--- | :--- | :--- |
-| [Devup UI](https://github.com/dev-five-git/devup-ui) | Open-source, zero-runtime CSS-in-JS library that uses a Rust-powered preprocessor to compile styles at build time, reducing runtime styling overhead. | Documentation localization, internationalization routing, localized metadata and frontend testing. |
+| Project | Description |
+| :--- | :--- |
+| [Devup UI](https://github.com/dev-five-git/devup-ui) | Open-source, zero-runtime CSS-in-JS library that uses a Rust-powered preprocessor to compile styles at build time, reducing runtime styling overhead. |
 
 ## Products in development
 
