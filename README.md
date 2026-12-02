@@ -16,9 +16,9 @@ I build web applications, serverless services and AI developer tools, with a foc
 
 ## Open-source contributions
 
-**[Devup UI](https://github.com/dev-five-git/devup-ui)** — Contributed Korean localization for the Figma Plugin documentation, including internationalized routing and localized metadata while preserving the English version. The contribution included build, TypeScript, lint and Playwright checks (6/6 tests passed).
-
-[Pull request #887](https://github.com/dev-five-git/devup-ui/pull/887)
+| Project | Description | Contribution |
+| :--- | :--- | :--- |
+| [Devup UI](https://github.com/dev-five-git/devup-ui) | Open-source, zero-runtime CSS-in-JS library that uses a Rust-powered preprocessor to compile styles at build time, reducing runtime styling overhead. | Documentation localization, internationalization routing, localized metadata and frontend testing. |
 
 ## Products in development
 
