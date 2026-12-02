@@ -2,18 +2,32 @@
 
 **KAIST undergraduate | Software engineering, AI systems & cloud infrastructure**
 
-I build software to solve practical problems, from web applications and automated services to AI-agent evaluation tools. I am interested in reliable Internet infrastructure, efficient computing, and taking projects from an idea to a working deployment.
+I build web applications, serverless services and AI developer tools, with a focus on reliability, automation and computational efficiency.
 
 [LinkedIn](https://www.linkedin.com/in/adil-zhiyenbayev-8a41a628b/) · Daejeon, South Korea
 
-## Selected engineering projects
+## Public engineering projects
 
 | Project | Engineering work |
 | :--- | :--- |
-| [KAIST Event Radar](https://github.com/heroofkaist/kaist-event-radar) | Serverless event discovery and deadline monitoring built on Cloudflare Workers, SQLite-backed Durable Objects and Cron Triggers. Implements bounded concurrent requests, persistent snapshots, retry handling, partial-outage recovery and automated tests. |
-| [Mane](https://scrollmane.com) | Developing a digital wellbeing app for iOS and Android. Built its public website and waitlist API with Cloudflare Pages, Pages Functions and Redis, including automated deployment, integration tests and health checks. |
-| [Aurolio](https://github.com/heroofkaist/aurolio) | Research and tooling for AI-agent efficiency. Builds reproducible benchmarks, context optimization and tool-reliability experiments, measuring execution cost against verified task completion. [Technical report](https://github.com/heroofkaist/aurolio/blob/main/docs/research/technical_report.md) |
-| [Oquflow](https://oquflow.com) | AI-assisted grading platform with document processing, rubric-based assessment, batch workflows and teacher review. Developed with Python, FastAPI and a web frontend. |
+| [KAIST Event Radar](https://github.com/heroofkaist/kaist-event-radar) | Serverless event discovery and deadline monitoring using Cloudflare Workers, SQLite-backed Durable Objects and Cron Triggers. Bounded concurrency, persistent snapshots, retry handling, partial-outage recovery and automated tests. |
+| [Aurolio](https://github.com/heroofkaist/aurolio) | AI-agent efficiency research and tooling. Reproducible benchmarks, context optimization and tool-reliability experiments, measuring execution cost against verified task completion. [Technical report](https://github.com/heroofkaist/aurolio/blob/main/docs/research/technical_report.md) |
+| [AI Diff Judge](https://github.com/heroofkaist/ai-diff-judge) | Automated code review using Git diffs, AST-based function extraction, structured LLM evaluation and GitHub pull request integration. |
+
+## Open-source contributions
+
+**[Devup UI](https://github.com/dev-five-git/devup-ui)** — Contributed Korean localization for the Figma Plugin documentation, including internationalized routing and localized metadata while preserving the English version. The contribution included build, TypeScript, lint and Playwright checks (6/6 tests passed).
+
+[Pull request #887](https://github.com/dev-five-git/devup-ui/pull/887)
+
+## Products in development
+
+These projects have public websites and private source repositories.
+
+| Product | Engineering work |
+| :--- | :--- |
+| [Mane](https://scrollmane.com) | Digital wellbeing app for iOS and Android. Its website and waitlist API use Cloudflare Pages, Pages Functions and Redis, with automated deployments, integration tests and health checks. |
+| [Oquflow](https://oquflow.com) | AI-assisted assessment platform with document processing, rubric-based grading, batch review and teacher approval workflows. Python, FastAPI and web frontend. |
 
 ## Technical skills
 
@@ -26,7 +40,6 @@ I build software to solve practical problems, from web applications and automate
 
 - **Gamma-ray burst afterglows (2025):** Numerical modeling, observational data analysis and Markov chain Monte Carlo parameter estimation.
 - **[Wildfire firebrand transport](https://github.com/heroofkaist/model-for-save_the_earth):** Computational research on windborne particle transport using numerical simulation and machine learning.
-- **Open source:** Documentation localization contribution to [Devup UI](https://github.com/dev-five-git/devup-ui).
 
 ## Selected achievements
 
