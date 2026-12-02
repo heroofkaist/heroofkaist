@@ -39,7 +39,6 @@ These projects have public websites and private source repositories.
 ## Research experience
 
 - **Gamma-ray burst afterglows (2025):** Numerical modeling, observational data analysis and Markov chain Monte Carlo parameter estimation.
-- **[Wildfire firebrand transport](https://github.com/heroofkaist/model-for-save_the_earth):** Computational research on windborne particle transport using numerical simulation and machine learning.
 
 ## Selected achievements
 
